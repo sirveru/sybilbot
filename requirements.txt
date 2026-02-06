@@ -1,0 +1,5 @@
+discord.py
+python-dotenv
+pymongo
+cerebras_cloud_sdk
+mem0ai
